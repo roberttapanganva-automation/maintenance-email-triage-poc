@@ -1,0 +1,90 @@
+{
+  "firstRun": {
+    "duplicate": false,
+    "maintenanceCase": {
+      "caseId": "case_org_demo_AAMkAG-demo-001",
+      "organizationId": "org_demo",
+      "providerMessageId": "AAMkAG-demo-001",
+      "normalizedSender": "sarah@example.com",
+      "subject": "Urgent: A/C leak in Unit 305",
+      "match": {
+        "tenantId": "tenant_1001",
+        "tenantName": "Sarah Cruz",
+        "propertyId": "property_200",
+        "propertyName": "Pine Plaza",
+        "unitId": "unit_305",
+        "unitLabel": "305",
+        "evidence": [
+          "Sender matched tenant Sarah Cruz.",
+          "Matched property Pine Plaza and unit 305."
+        ]
+      },
+      "classification": {
+        "category": "hvac",
+        "urgency": "high",
+        "summary": "hvac request received from Sarah@Example.com.",
+        "recommendedResponsibility": "unclear",
+        "responsibilityEvidence": [],
+        "missingInformation": [],
+        "modelReportedConfidence": 0.92
+      },
+      "review": {
+        "requiresHumanReview": true,
+        "reasons": [
+          "Urgent maintenance requests require staff review.",
+          "Responsibility is not supported by approved lease-rule evidence.",
+          "No responsibility evidence was supplied.",
+          "Phase 1 requires human approval before responsibility actions."
+        ],
+        "evidenceScore": 0.75
+      },
+      "status": "needs_review",
+      "createdAt": "2026-08-05T14:06:59.823Z"
+    }
+  },
+  "duplicateRun": {
+    "duplicate": true,
+    "maintenanceCase": {
+      "caseId": "case_org_demo_AAMkAG-demo-001",
+      "organizationId": "org_demo",
+      "providerMessageId": "AAMkAG-demo-001",
+      "normalizedSender": "sarah@example.com",
+      "subject": "Urgent: A/C leak in Unit 305",
+      "match": {
+        "tenantId": "tenant_1001",
+        "tenantName": "Sarah Cruz",
+        "propertyId": "property_200",
+        "propertyName": "Pine Plaza",
+        "unitId": "unit_305",
+        "unitLabel": "305",
+        "evidence": [
+          "Sender matched tenant Sarah Cruz.",
+          "Matched property Pine Plaza and unit 305."
+        ]
+      },
+      "classification": {
+        "category": "hvac",
+        "urgency": "high",
+        "summary": "hvac request received from Sarah@Example.com.",
+        "recommendedResponsibility": "unclear",
+        "responsibilityEvidence": [],
+        "missingInformation": [],
+        "modelReportedConfidence": 0.92
+      },
+      "review": {
+        "requiresHumanReview": true,
+        "reasons": [
+          "Urgent maintenance requests require staff review.",
+          "Responsibility is not supported by approved lease-rule evidence.",
+          "No responsibility evidence was supplied.",
+          "Phase 1 requires human approval before responsibility actions."
+        ],
+        "evidenceScore": 0.75
+      },
+      "status": "needs_review",
+      "createdAt": "2026-08-05T14:06:59.823Z"
+    }
+  },
+  "storedCaseCount": 1,
+  "deadLetterCount": 0
+}

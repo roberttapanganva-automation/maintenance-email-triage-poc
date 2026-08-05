@@ -1,0 +1,18 @@
+{
+  "name": "maintenance-triage-poc",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Small production-minded proof of concept for AI-assisted maintenance email triage.",
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test tests/*.test.mjs",
+    "demo": "npm run build && node dist/index.js"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.3"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
